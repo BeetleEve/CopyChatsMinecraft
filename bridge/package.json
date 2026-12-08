@@ -1,0 +1,8 @@
+{
+  "name": "minecraft-chat-bridge-helper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.mjs", "test": "node --test" },
+  "devDependencies": { "playwright": "1.58.2" }
+}

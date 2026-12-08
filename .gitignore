@@ -1,0 +1,15 @@
+.gradle/
+build/
+.tools/
+run/
+bridge/node_modules/
+bridge/data/
+*.log
+.idea/
+edge-extension/config.js
+dist/
+.env
+.env.*
+!.env.example
+*.pem
+*.key

@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Beetle Minecraft → Telemost / BlaTube",
+  "description": "Пересылает сообщения Minecraft в открытую вкладку Телемоста или BlaTube по ссылке из чата.",
+  "version": "1.2.0",
+  "permissions": ["scripting", "alarms"],
+  "host_permissions": ["http://127.0.0.1/*", "https://telemost.yandex.ru/*", "https://telemost.yandex.com/*", "https://blatube.com/rooms/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://telemost.yandex.ru/j/*", "https://telemost.yandex.com/j/*", "https://blatube.com/rooms/*"],
+    "js": ["rooms.js", "content.js"],
+    "run_at": "document_idle"
+  }],
+  "action": { "default_title": "Minecraft → Телемост/BlaTube: зелёный = подключено, ! = ошибка" }
+}

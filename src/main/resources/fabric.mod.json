@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "chatbridge",
+  "version": "1.0.0",
+  "name": "Beetle & Sandmann Chat Bridge",
+  "description": "Client chat relay to Telegram and Telemost",
+  "environment": "client",
+  "entrypoints": { "client": ["ru.beetleeve.chatbridge.ChatBridgeClient"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "26.2", "java": ">=25", "fabric-api": "*" }
+}
